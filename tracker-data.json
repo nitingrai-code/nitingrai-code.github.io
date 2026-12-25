@@ -1,1 +1,184 @@
-{"_comment":"DAILY UPDATE: sirf is file ke numbers badlo, tracker.html apne aap naya data dikhayega. Public page hai - orders, customer data, email, phone ya revenue kabhi mat daalna.","instagram":{"bioLinkTaps30d":4,"followers":67,"handle":"@stichify_com","period":"24 Nov - 24 Dec 2026","profileVisits30d":82,"views30d":1663},"updated":"25 December 2026","website":{"domain":"stichifyco.com","ga4Connected":false,"ordersConnected":false,"visitors":2800,"visitorsNote":"December 1-23, approx unique visitors","visitorsTarget":10000},"youtube":{"channel":"Gaurav Rai","handle":"@raigaurav1","subscribers":1180,"subscribersTarget":1000,"totalViews":203309,"videos":290,"watchHours":866,"watchHoursTarget":4000}}
+{
+ "_comment": "DAILY UPDATE: sirf is file ke numbers/lists badlo, index.html apne aap naya data dikhayega. Public page hai - orders, customer data, email, phone ya revenue kabhi mat daalna.",
+ "updated": "25 December 2026",
+ "instagram": {
+  "handle": "@stichify_com",
+  "followers": 67,
+  "views30d": 1614,
+  "profileVisits30d": 81,
+  "bioLinkTaps30d": 4,
+  "period": "25 Nov - 24 Dec 2026",
+  "interactions30d": 159,
+  "likes30d": 146,
+  "comments30d": 9,
+  "shares30d": 3,
+  "reelsViews30d": 938,
+  "postsViews30d": 556,
+  "storiesViews30d": 108,
+  "nonFollowerShare": "69%",
+  "reels": [
+   {
+    "title": "Hoodie era reel (brand showcase)",
+    "views": 150,
+    "likes": 17,
+    "comments": 0,
+    "label": "Sabse achhi reel"
+   },
+   {
+    "title": "Christmas hoodie reel (red hoodie)",
+    "views": 123,
+    "likes": 17,
+    "comments": 1,
+    "label": "Achhi"
+   },
+   {
+    "title": "Too heavy to ignore (4 colour hoodie)",
+    "views": 78,
+    "likes": 17,
+    "comments": 3,
+    "label": "Nayi hai, badh rahi hai"
+   }
+  ],
+  "problems": [
+   "Bio link taps bahut kam hain - 30 din me sirf 4, matlab log profile dekh ke website tak nahi ja rahe.",
+   "Followers slow badh rahe hain - abhi 67 hi hain.",
+   "Views ka 69% non-followers se hai, lekin wo follow nahi kar rahe - reel ke end me follow wala hook kamzor hai.",
+   "Shares sirf 3 hain 30 din me - content share karne layak moment kam hai."
+  ],
+  "nextSteps": [
+   "Roz kam se kam 3 fresh reels - hoodie + colourful printed t-shirts, real product jaisa dikhe.",
+   "Har reel/story me saaf CTA: 'Bio link se shop karo' + link sticker.",
+   "Reel ke pehle 2 second me bada hook, end me 'Follow karo' bolo.",
+   "Roz story with music, poll/question sticker se engagement badhao."
+  ]
+ },
+ "youtube": {
+  "handle": "@raigaurav1",
+  "channel": "Gaurav Rai",
+  "subscribers": 1180,
+  "subscribersTarget": 1000,
+  "watchHours": 866,
+  "watchHoursTarget": 4000,
+  "watchHoursLeft": 3134,
+  "videos": 290,
+  "totalViews": 203349,
+  "last28d": {
+   "views": 2650,
+   "watchMinutes": 1343,
+   "subscribersGained": 11,
+   "likes": 70,
+   "comments": 4
+  },
+  "recentVideos": [
+   {
+    "title": "Shiva Tandava - Science Behind",
+    "views": 397,
+    "likes": 26,
+    "label": "Thik-thak"
+   },
+   {
+    "title": "Super El Nino 2026 (naya thumbnail 24 Dec)",
+    "views": 1394,
+    "likes": 26,
+    "label": "Recent me sabse achhi"
+   },
+   {
+    "title": "Abhinay sir exposed",
+    "views": 63,
+    "likes": 4,
+    "label": "Kamzor"
+   },
+   {
+    "title": "Soda Scam",
+    "views": 53,
+    "likes": 7,
+    "label": "Kamzor"
+   },
+   {
+    "title": "Bengal Election BJP vs TMC",
+    "views": 53,
+    "likes": 9,
+    "label": "Kamzor"
+   },
+   {
+    "title": "Mamata Banerjee - Iron Lady",
+    "views": 327,
+    "likes": 19,
+    "label": "Thik-thak"
+   },
+   {
+    "title": "Fake Army Training Scam (naya thumbnail 24 Dec)",
+    "views": 630,
+    "likes": 23,
+    "label": "Achhi"
+   }
+  ],
+  "topVideos": [
+   {
+    "title": "Tatkal Ticket Scam EXPOSED",
+    "views": 15309,
+    "likes": 348
+   },
+   {
+    "title": "Chhath Puja - kyu aur kaise",
+    "views": 9868,
+    "likes": 96
+   },
+   {
+    "title": "Naga Sadhu Documentary",
+    "views": 8999,
+    "likes": 105
+   },
+   {
+    "title": "Murga Mahadev Mandir ki kahani",
+    "views": 8470,
+    "likes": 148
+   },
+   {
+    "title": "Kumbh Mela 2025",
+    "views": 2540,
+    "likes": 61
+   },
+   {
+    "title": "Online Shopping Scams",
+    "views": 2128,
+    "likes": 52
+   }
+  ],
+  "problems": [
+   "Sabse badi galti: lagbhag 5 mahine se koi naya video upload nahi hua - channel thanda pad gaya hai.",
+   "Recent videos sirf 50-400 views pe atke hain, jabki purani top videos 8,000-15,000 views la chuki hain.",
+   "Topic mix hai - Shiva, soda scam, crime, politics sab ek saath; audience ko samajh nahi aata channel kis baare me hai.",
+   "Har title me #trending likha hai, isse koi fayda nahi hota.",
+   "Thumbnail aur title kamzor hain - click hi nahi milta to views kaise badhenge. El Nino aur Fake Army ke thumbnail 24 Dec ko naye lagaye hain.",
+   "Watch hours 866/4,000 hain - abhi 3,134 ghante aur chahiye monetisation ke liye. Last 28 din me sirf ~22 ghante watch time aaya."
+  ],
+  "nextSteps": [
+   "Hafta me 3 long video, ek hi topic line pe - current affairs / scam expose / samaj ke mudde, Open Letter style me.",
+   "Thumbnail: bada face + sirf 3 shabd, mobile pe saaf dikhe.",
+   "Title Hindi me sawal jaisa rakho, #trending hatao.",
+   "Video ke pehle 3 second me hook - sabse bada sawal pehle bolo.",
+   "Roz 1 Shorts daalo taaki channel phir garam ho.",
+   "Aise hi chala to 2-3 mahine me 4,000 watch hours poore ho sakte hain."
+  ]
+ },
+ "website": {
+  "domain": "stichifyco.com",
+  "visitors": 2800,
+  "visitorsNote": "December 1-23, approx unique visitors",
+  "visitorsTarget": 10000,
+  "ordersConnected": false,
+  "ga4Connected": false,
+  "problems": [
+   "Visitors abhi ~2,800/month ke aas-paas hain, goal 10,000/month hai - abhi 28% hi poora hai.",
+   "Google Analytics (GA4) abhi connected nahi hai, isliye exact visitor/order tracking nahi ho pa raha.",
+   "Instagram se website pe log kam aa rahe hain - bio link taps sirf 4 (30 din)."
+  ],
+  "nextSteps": [
+   "Roz reels + story se Instagram traffic website pe bhejo, har jagah shop link do.",
+   "GA4 connect karo taaki visitor aur order sahi se count ho.",
+   "Hoodie launch ki price/date final karke website + email pe announce karo.",
+   "Google search (SEO) pe kaam chal raha hai - asar kuch hafton me dikhega."
+  ]
+ }
+}

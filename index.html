@@ -5,129 +5,365 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>STICHIFY Tracker</title>
-<meta name="description" content="STICHIFY Instagram, YouTube aur website progress tracker.">
+<meta name="description" content="STICHIFY Instagram, YouTube aur website progress tracker - detail ke saath.">
 <style>
-  *{box-sizing:border-box;margin:0;padding:0}
-  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#0b0b0f;color:#f4f1ea;min-height:100vh;padding:28px 18px 48px}
-  .wrap{max-width:880px;margin:0 auto}
-  header{text-align:center;padding:18px 0 8px}
-  .brand{letter-spacing:.35em;font-size:13px;color:#c9a86a;font-weight:700}
-  h1{font-size:clamp(28px,6vw,44px);font-weight:800;margin:10px 0 6px}
-  .sub{color:#a8a29e;font-size:15px}
-  .updated{display:inline-block;margin-top:14px;padding:6px 14px;border:1px solid #2a2a33;border-radius:999px;font-size:13px;color:#d6d3cd;background:#14141b}
-  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin-top:28px}
-  .card{background:#14141b;border:1px solid #24242e;border-radius:18px;padding:22px}
-  .card h2{font-size:17px;margin-bottom:2px}
-  .handle{color:#c9a86a;font-size:13px;margin-bottom:18px}
-  .big{font-size:40px;font-weight:800;line-height:1}
-  .biglabel{color:#a8a29e;font-size:13px;margin:6px 0 18px}
-  .row{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-top:1px solid #24242e;font-size:14px}
-  .row span:first-child{color:#a8a29e}
-  .row span:last-child{font-weight:700;text-align:right}
-  .bar{height:10px;background:#24242e;border-radius:999px;overflow:hidden;margin:8px 0 6px}
-  .fill{height:100%;background:linear-gradient(90deg,#c9a86a,#e8cf9a);border-radius:999px;transition:width .8s ease}
-  .barlabel{display:flex;justify-content:space-between;font-size:13px;color:#a8a29e}
-  .barlabel b{color:#f4f1ea}
-  .done{color:#7bc47f;font-weight:700}
-  .note{margin-top:16px;background:#14141b;border:1px dashed #33333f;border-radius:18px;padding:18px 22px;color:#a8a29e;font-size:14px;line-height:1.6}
-  footer{text-align:center;color:#6b675f;font-size:13px;margin-top:30px;line-height:1.7}
-  a{color:#c9a86a;text-decoration:none}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#0b0b0f;color:#f4f1ea;min-height:100vh;padding:28px 16px 48px}
+.wrap{max-width:880px;margin:0 auto}
+header{text-align:center;padding:14px 0 6px}
+.brand{letter-spacing:.35em;font-size:13px;color:#c9a86a;font-weight:700}
+h1{font-size:clamp(28px,6vw,44px);font-weight:800;margin:10px 0 6px}
+.sub{color:#a8a29e;font-size:15px;line-height:1.5}
+.updated{display:inline-block;margin-top:14px;padding:6px 14px;border:1px solid #2a2a33;border-radius:999px;font-size:13px;color:#d6d3cd;background:#14141b}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin-top:26px}
+.card{background:#14141b;border:1px solid #24242e;border-radius:18px;padding:22px;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.card:active{border-color:#c9a86a}
+.card h2{font-size:17px;margin-bottom:2px}
+.handle{color:#c9a86a;font-size:13px;margin-bottom:16px}
+.big{font-size:40px;font-weight:800;line-height:1}
+.biglabel{color:#a8a29e;font-size:13px;margin:6px 0 16px}
+.row{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-top:1px solid #24242e;font-size:14px}
+.row span:first-child{color:#a8a29e}
+.row span:last-child{font-weight:700;text-align:right}
+.bar{height:10px;background:#24242e;border-radius:999px;overflow:hidden;margin:8px 0 6px}
+.fill{height:100%;background:linear-gradient(90deg,#c9a86a,#e8cf9a);border-radius:999px;transition:width .8s ease}
+.barlabel{display:flex;justify-content:space-between;font-size:13px;color:#a8a29e}
+.barlabel b{color:#f4f1ea}
+.done{color:#7bc47f;font-weight:700}
+.tap{margin-top:16px;text-align:center;font-size:14px;font-weight:700;color:#0b0b0f;background:#c9a86a;border-radius:999px;padding:10px}
+.detail{display:none;margin-top:16px;background:#101017;border:1px solid #c9a86a;border-radius:18px;padding:22px}
+.detail.open{display:block}
+.detail h2{font-size:20px;margin-bottom:4px}
+.detail h3{font-size:15px;color:#c9a86a;margin:20px 0 8px}
+.detail p{color:#d6d3cd;font-size:14px;line-height:1.6}
+.vrow{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:10px 0;border-top:1px solid #24242e}
+.vrow .t{font-size:14px;line-height:1.45}
+.vrow .m{color:#a8a29e;font-size:12px;margin-top:2px}
+.vrow .v{text-align:right;white-space:nowrap}
+.vrow .v b{font-size:16px}
+.tag{display:inline-block;font-size:11px;font-weight:700;padding:2px 8px;border-radius:999px;margin-top:3px;background:#24242e;color:#d6d3cd}
+.tag.good{background:#1d3320;color:#7bc47f}
+.tag.bad{background:#3a1f1f;color:#e08a8a}
+ul{list-style:none}
+ul li{font-size:14px;line-height:1.6;color:#d6d3cd;padding:7px 0 7px 22px;position:relative;border-top:1px solid #1e1e28}
+ul li:before{content:"•";position:absolute;left:4px;color:#c9a86a;font-weight:800}
+.closebtn{margin-top:18px;width:100%;padding:11px;border-radius:999px;border:1px solid #2a2a33;background:#14141b;color:#f4f1ea;font-size:14px;font-weight:700;cursor:pointer}
+.note{margin-top:16px;background:#14141b;border:1px dashed #33333f;border-radius:18px;padding:18px 22px;color:#a8a29e;font-size:14px;line-height:1.6}
+footer{text-align:center;color:#6b675f;font-size:13px;margin-top:30px;line-height:1.7}
+a{color:#c9a86a;text-decoration:none}
 </style>
 </head>
 <body>
 <div class="wrap">
-  <header>
-    <div class="brand">S T I C H I F Y</div>
-    <h1>Progress Tracker</h1>
-    <p class="sub">Instagram &middot; YouTube &middot; Website &mdash; sab progress ek jagah</p>
-    <div class="updated">Last update: <span id="updated">25 December 2026</span></div>
-  </header>
+<header>
+<div class="brand">S T I C H I F Y</div>
+<h1>Progress Tracker</h1>
+<p class="sub">Instagram · YouTube · Website — sab progress ek jagah<br><b style="color:#f4f1ea">Kisi bhi card pe tap karo, poori detail khulegi 👇</b></p>
+<div class="updated">Last update: <span id="updated">25 December 2026</span></div>
+</header>
 
-  <div class="grid">
-    <section class="card">
-      <h2>📸 Instagram</h2>
-      <div class="handle" id="ig-handle">@stichify_com</div>
-      <div class="big" id="ig-followers">67</div>
-      <div class="biglabel">Followers</div>
-      <div class="row"><span>Views (30 din)</span><span id="ig-views">1,663</span></div>
-      <div class="row"><span>Profile visits (30 din)</span><span id="ig-visits">82</span></div>
-      <div class="row"><span>Bio link taps (30 din)</span><span id="ig-taps">4</span></div>
-      <div class="row"><span>Period</span><span id="ig-period">24 Nov - 24 Dec 2026</span></div>
-    </section>
+<div class="grid">
+<section class="card" onclick="toggleDetail('ig')">
+<h2>📸 Instagram</h2><div class="handle" id="ig-handle">@stichify_com</div>
+<div class="big" id="ig-followers">67</div><div class="biglabel">Followers</div>
+<div class="row"><span>Views (30 din)</span><span id="ig-views">-</span></div>
+<div class="row"><span>Profile visits (30 din)</span><span id="ig-visits">-</span></div>
+<div class="row"><span>Bio link taps (30 din)</span><span id="ig-taps">-</span></div>
+<div class="tap">Detail dekho 👆</div>
+</section>
 
-    <section class="card">
-      <h2>▶️ YouTube Monetisation</h2>
-      <div class="handle"><span id="yt-channel">Gaurav Rai</span> &middot; <span id="yt-handle">@raigaurav1</span></div>
-      <div class="big"><span id="yt-watch">866</span><span style="font-size:20px;color:#a8a29e"> / 4,000</span></div>
-      <div class="biglabel">Watch hours</div>
-      <div class="bar"><div class="fill" id="yt-bar" style="width:21.6%"></div></div>
-      <div class="barlabel"><span>Monetisation progress</span><b id="yt-pct">21.6%</b></div>
-      <div class="row" style="margin-top:14px"><span>Subscribers</span><span><span id="yt-subs">1,180</span> <span class="done">✓ 1,000 target poora</span></span></div>
-      <div class="row"><span>Videos</span><span id="yt-videos">290</span></div>
-      <div class="row"><span>Total views</span><span id="yt-views">2,03,309</span></div>
-    </section>
+<section class="card" onclick="toggleDetail('yt')">
+<h2>▶️ YouTube Monetisation</h2><div class="handle"><span id="yt-channel">Gaurav Rai</span> · <span id="yt-handle">@raigaurav1</span></div>
+<div class="big"><span id="yt-watch">866</span><span style="font-size:20px;color:#a8a29e"> / 4,000</span></div>
+<div class="biglabel">Watch hours</div>
+<div class="bar"><div class="fill" id="yt-bar" style="width:21.6%"></div></div>
+<div class="barlabel"><span>Monetisation progress</span><b id="yt-pct">21.6%</b></div>
+<div class="row" style="margin-top:12px"><span>Subscribers</span><span><span id="yt-subs">1,180</span> <span class="done">✓ target poora</span></span></div>
+<div class="row"><span>Total views</span><span id="yt-views">-</span></div>
+<div class="tap">Detail dekho 👆</div>
+</section>
 
-    <section class="card">
-      <h2>🌐 Website</h2>
-      <div class="handle" id="web-domain">stichifyco.com</div>
-      <div class="big" id="web-visitors">~2,800</div>
-      <div class="biglabel" id="web-note">December 1-23, approx unique visitors</div>
-      <div class="bar"><div class="fill" id="web-bar" style="width:28%"></div></div>
-      <div class="barlabel"><span>Goal: 10,000 visitors / month</span><b id="web-pct">28%</b></div>
-      <div class="row" style="margin-top:14px"><span>Orders analytics</span><span id="web-orders">Abhi connected nahi</span></div>
-      <div class="row"><span>GA4 analytics</span><span id="web-ga4">Abhi connected nahi</span></div>
-    </section>
-  </div>
-
-  <p class="note">Ye page roz update hota hai. Numbers Instagram, YouTube aur website ke real data se aate hain. Orders aur customer details privacy ke liye is public page par nahi dikhaye jaate.</p>
-
-  <footer>
-    <a href="https://stichifyco.com">stichifyco.com</a> &middot; Lucknow<br>
-    Wear Your Confidence
-  </footer>
+<section class="card" onclick="toggleDetail('web')">
+<h2>🌐 Website</h2><div class="handle" id="web-domain">stichifyco.com</div>
+<div class="big" id="web-visitors">~2,800</div><div class="biglabel" id="web-note">Visitors</div>
+<div class="bar"><div class="fill" id="web-bar" style="width:28%"></div></div>
+<div class="barlabel"><span>Goal: 10,000 / month</span><b id="web-pct">28%</b></div>
+<div class="tap">Detail dekho 👆</div>
+</section>
 </div>
 
+<section class="detail" id="detail-ig"></section>
+<section class="detail" id="detail-yt"></section>
+<section class="detail" id="detail-web"></section>
+
+<p class="note">Ye page roz update hota hai — numbers, video/reel performance, galtiyaan aur sudhaar sab. Orders aur customer details privacy ke liye is public page par nahi dikhaye jaate.</p>
+<footer><a href="https://stichifyco.com">stichifyco.com</a> · Lucknow<br>Wear Your Confidence</footer>
+</div>
 <script>
-// Fallback numbers (agar data file load na ho). Asli daily update tracker-data.json mein hota hai.
 var FALLBACK = {
-  updated: "25 December 2026",
-  instagram: {handle:"@stichify_com", followers:67, views30d:1663, profileVisits30d:82, bioLinkTaps30d:4, period:"24 Nov - 24 Dec 2026"},
-  youtube: {handle:"@raigaurav1", channel:"Gaurav Rai", subscribers:1180, subscribersTarget:1000, watchHours:866, watchHoursTarget:4000, videos:290, totalViews:203309},
-  website: {domain:"stichifyco.com", visitors:2800, visitorsNote:"December 1-23, approx unique visitors", visitorsTarget:10000, ordersConnected:false, ga4Connected:false}
+ "_comment": "DAILY UPDATE: sirf is file ke numbers/lists badlo, index.html apne aap naya data dikhayega. Public page hai - orders, customer data, email, phone ya revenue kabhi mat daalna.",
+ "updated": "25 December 2026",
+ "instagram": {
+  "handle": "@stichify_com",
+  "followers": 67,
+  "views30d": 1614,
+  "profileVisits30d": 81,
+  "bioLinkTaps30d": 4,
+  "period": "25 Nov - 24 Dec 2026",
+  "interactions30d": 159,
+  "likes30d": 146,
+  "comments30d": 9,
+  "shares30d": 3,
+  "reelsViews30d": 938,
+  "postsViews30d": 556,
+  "storiesViews30d": 108,
+  "nonFollowerShare": "69%",
+  "reels": [
+   {
+    "title": "Hoodie era reel (brand showcase)",
+    "views": 150,
+    "likes": 17,
+    "comments": 0,
+    "label": "Sabse achhi reel"
+   },
+   {
+    "title": "Christmas hoodie reel (red hoodie)",
+    "views": 123,
+    "likes": 17,
+    "comments": 1,
+    "label": "Achhi"
+   },
+   {
+    "title": "Too heavy to ignore (4 colour hoodie)",
+    "views": 78,
+    "likes": 17,
+    "comments": 3,
+    "label": "Nayi hai, badh rahi hai"
+   }
+  ],
+  "problems": [
+   "Bio link taps bahut kam hain - 30 din me sirf 4, matlab log profile dekh ke website tak nahi ja rahe.",
+   "Followers slow badh rahe hain - abhi 67 hi hain.",
+   "Views ka 69% non-followers se hai, lekin wo follow nahi kar rahe - reel ke end me follow wala hook kamzor hai.",
+   "Shares sirf 3 hain 30 din me - content share karne layak moment kam hai."
+  ],
+  "nextSteps": [
+   "Roz kam se kam 3 fresh reels - hoodie + colourful printed t-shirts, real product jaisa dikhe.",
+   "Har reel/story me saaf CTA: 'Bio link se shop karo' + link sticker.",
+   "Reel ke pehle 2 second me bada hook, end me 'Follow karo' bolo.",
+   "Roz story with music, poll/question sticker se engagement badhao."
+  ]
+ },
+ "youtube": {
+  "handle": "@raigaurav1",
+  "channel": "Gaurav Rai",
+  "subscribers": 1180,
+  "subscribersTarget": 1000,
+  "watchHours": 866,
+  "watchHoursTarget": 4000,
+  "watchHoursLeft": 3134,
+  "videos": 290,
+  "totalViews": 203349,
+  "last28d": {
+   "views": 2650,
+   "watchMinutes": 1343,
+   "subscribersGained": 11,
+   "likes": 70,
+   "comments": 4
+  },
+  "recentVideos": [
+   {
+    "title": "Shiva Tandava - Science Behind",
+    "views": 397,
+    "likes": 26,
+    "label": "Thik-thak"
+   },
+   {
+    "title": "Super El Nino 2026 (naya thumbnail 24 Dec)",
+    "views": 1394,
+    "likes": 26,
+    "label": "Recent me sabse achhi"
+   },
+   {
+    "title": "Abhinay sir exposed",
+    "views": 63,
+    "likes": 4,
+    "label": "Kamzor"
+   },
+   {
+    "title": "Soda Scam",
+    "views": 53,
+    "likes": 7,
+    "label": "Kamzor"
+   },
+   {
+    "title": "Bengal Election BJP vs TMC",
+    "views": 53,
+    "likes": 9,
+    "label": "Kamzor"
+   },
+   {
+    "title": "Mamata Banerjee - Iron Lady",
+    "views": 327,
+    "likes": 19,
+    "label": "Thik-thak"
+   },
+   {
+    "title": "Fake Army Training Scam (naya thumbnail 24 Dec)",
+    "views": 630,
+    "likes": 23,
+    "label": "Achhi"
+   }
+  ],
+  "topVideos": [
+   {
+    "title": "Tatkal Ticket Scam EXPOSED",
+    "views": 15309,
+    "likes": 348
+   },
+   {
+    "title": "Chhath Puja - kyu aur kaise",
+    "views": 9868,
+    "likes": 96
+   },
+   {
+    "title": "Naga Sadhu Documentary",
+    "views": 8999,
+    "likes": 105
+   },
+   {
+    "title": "Murga Mahadev Mandir ki kahani",
+    "views": 8470,
+    "likes": 148
+   },
+   {
+    "title": "Kumbh Mela 2025",
+    "views": 2540,
+    "likes": 61
+   },
+   {
+    "title": "Online Shopping Scams",
+    "views": 2128,
+    "likes": 52
+   }
+  ],
+  "problems": [
+   "Sabse badi galti: lagbhag 5 mahine se koi naya video upload nahi hua - channel thanda pad gaya hai.",
+   "Recent videos sirf 50-400 views pe atke hain, jabki purani top videos 8,000-15,000 views la chuki hain.",
+   "Topic mix hai - Shiva, soda scam, crime, politics sab ek saath; audience ko samajh nahi aata channel kis baare me hai.",
+   "Har title me #trending likha hai, isse koi fayda nahi hota.",
+   "Thumbnail aur title kamzor hain - click hi nahi milta to views kaise badhenge. El Nino aur Fake Army ke thumbnail 24 Dec ko naye lagaye hain.",
+   "Watch hours 866/4,000 hain - abhi 3,134 ghante aur chahiye monetisation ke liye. Last 28 din me sirf ~22 ghante watch time aaya."
+  ],
+  "nextSteps": [
+   "Hafta me 3 long video, ek hi topic line pe - current affairs / scam expose / samaj ke mudde, Open Letter style me.",
+   "Thumbnail: bada face + sirf 3 shabd, mobile pe saaf dikhe.",
+   "Title Hindi me sawal jaisa rakho, #trending hatao.",
+   "Video ke pehle 3 second me hook - sabse bada sawal pehle bolo.",
+   "Roz 1 Shorts daalo taaki channel phir garam ho.",
+   "Aise hi chala to 2-3 mahine me 4,000 watch hours poore ho sakte hain."
+  ]
+ },
+ "website": {
+  "domain": "stichifyco.com",
+  "visitors": 2800,
+  "visitorsNote": "December 1-23, approx unique visitors",
+  "visitorsTarget": 10000,
+  "ordersConnected": false,
+  "ga4Connected": false,
+  "problems": [
+   "Visitors abhi ~2,800/month ke aas-paas hain, goal 10,000/month hai - abhi 28% hi poora hai.",
+   "Google Analytics (GA4) abhi connected nahi hai, isliye exact visitor/order tracking nahi ho pa raha.",
+   "Instagram se website pe log kam aa rahe hain - bio link taps sirf 4 (30 din)."
+  ],
+  "nextSteps": [
+   "Roz reels + story se Instagram traffic website pe bhejo, har jagah shop link do.",
+   "GA4 connect karo taaki visitor aur order sahi se count ho.",
+   "Hoodie launch ki price/date final karke website + email pe announce karo.",
+   "Google search (SEO) pe kaam chal raha hai - asar kuch hafton me dikhega."
+  ]
+ }
 };
-function fmt(n){ return Number(n).toLocaleString("en-IN"); }
-function pct(a,b){ return b ? Math.min(100, Math.round(a/b*1000)/10) : 0; }
+function fmt(n){return Number(n||0).toLocaleString("en-IN");}
+function pct(a,b){return b?Math.min(100,Math.round(a/b*1000)/10):0;}
+function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
+function tagClass(l){l=(l||"").toLowerCase();if(l.indexOf("achh")>-1||l.indexOf("sabse")>-1)return"tag good";if(l.indexOf("kamzor")>-1)return"tag bad";return"tag";}
+function vrows(list,unit){return (list||[]).map(function(v){
+ return '<div class="vrow"><div><div class="t">'+esc(v.title)+'</div><div class="m">'+(v.likes!=null?fmt(v.likes)+" likes":"")+(v.comments!=null?" · "+fmt(v.comments)+" comments":"")+'</div>'+(v.label?'<span class="'+tagClass(v.label)+'">'+esc(v.label)+'</span>':"")+'</div><div class="v"><b>'+fmt(v.views)+'</b><div class="m">'+unit+'</div></div></div>';
+}).join("");}
+function ulist(list){return "<ul>"+(list||[]).map(function(x){return "<li>"+esc(x)+"</li>";}).join("")+"</ul>";}
+function closeBtn(k){return '<button class="closebtn" onclick="toggleDetail(\''+k+'\')">Band karo ✕</button>';}
 function render(d){
-  document.getElementById("updated").textContent = d.updated;
-  document.getElementById("ig-handle").textContent = d.instagram.handle;
-  document.getElementById("ig-followers").textContent = fmt(d.instagram.followers);
-  document.getElementById("ig-views").textContent = fmt(d.instagram.views30d);
-  document.getElementById("ig-visits").textContent = fmt(d.instagram.profileVisits30d);
-  document.getElementById("ig-taps").textContent = fmt(d.instagram.bioLinkTaps30d);
-  document.getElementById("ig-period").textContent = d.instagram.period;
-  document.getElementById("yt-channel").textContent = d.youtube.channel;
-  document.getElementById("yt-handle").textContent = d.youtube.handle;
-  document.getElementById("yt-watch").textContent = fmt(d.youtube.watchHours);
-  var yp = pct(d.youtube.watchHours, d.youtube.watchHoursTarget);
-  document.getElementById("yt-bar").style.width = yp + "%";
-  document.getElementById("yt-pct").textContent = yp + "%";
-  document.getElementById("yt-subs").textContent = fmt(d.youtube.subscribers);
-  document.getElementById("yt-videos").textContent = fmt(d.youtube.videos);
-  document.getElementById("yt-views").textContent = fmt(d.youtube.totalViews);
-  document.getElementById("web-domain").textContent = d.website.domain;
-  document.getElementById("web-visitors").textContent = "~" + fmt(d.website.visitors);
-  document.getElementById("web-note").textContent = d.website.visitorsNote;
-  var wp = pct(d.website.visitors, d.website.visitorsTarget);
-  document.getElementById("web-bar").style.width = wp + "%";
-  document.getElementById("web-pct").textContent = wp + "%";
-  document.getElementById("web-orders").textContent = d.website.ordersConnected ? "Connected" : "Abhi connected nahi";
-  document.getElementById("web-ga4").textContent = d.website.ga4Connected ? "Connected" : "Abhi connected nahi";
+ document.getElementById("updated").textContent=d.updated;
+ var ig=d.instagram,yt=d.youtube,web=d.website;
+ document.getElementById("ig-handle").textContent=ig.handle;
+ document.getElementById("ig-followers").textContent=fmt(ig.followers);
+ document.getElementById("ig-views").textContent=fmt(ig.views30d);
+ document.getElementById("ig-visits").textContent=fmt(ig.profileVisits30d);
+ document.getElementById("ig-taps").textContent=fmt(ig.bioLinkTaps30d);
+ document.getElementById("yt-channel").textContent=yt.channel;
+ document.getElementById("yt-handle").textContent=yt.handle;
+ document.getElementById("yt-watch").textContent=fmt(yt.watchHours);
+ var yp=pct(yt.watchHours,yt.watchHoursTarget);
+ document.getElementById("yt-bar").style.width=yp+"%";
+ document.getElementById("yt-pct").textContent=yp+"%";
+ document.getElementById("yt-subs").textContent=fmt(yt.subscribers);
+ document.getElementById("yt-views").textContent=fmt(yt.totalViews);
+ document.getElementById("web-domain").textContent=web.domain;
+ document.getElementById("web-visitors").textContent="~"+fmt(web.visitors);
+ document.getElementById("web-note").textContent=web.visitorsNote;
+ var wp=pct(web.visitors,web.visitorsTarget);
+ document.getElementById("web-bar").style.width=wp+"%";
+ document.getElementById("web-pct").textContent=wp+"%";
+
+ document.getElementById("detail-ig").innerHTML=
+  "<h2>📸 Instagram Detail</h2><p>"+esc(ig.handle)+" · "+esc(ig.period)+"</p>"+
+  '<div class="row" style="margin-top:12px"><span>Followers</span><span>'+fmt(ig.followers)+'</span></div>'+
+  '<div class="row"><span>Views (30 din)</span><span>'+fmt(ig.views30d)+'</span></div>'+
+  '<div class="row"><span>Reels views / Posts views / Stories views</span><span>'+fmt(ig.reelsViews30d)+" / "+fmt(ig.postsViews30d)+" / "+fmt(ig.storiesViews30d)+'</span></div>'+
+  '<div class="row"><span>Profile visits</span><span>'+fmt(ig.profileVisits30d)+'</span></div>'+
+  '<div class="row"><span>Bio link taps</span><span>'+fmt(ig.bioLinkTaps30d)+'</span></div>'+
+  '<div class="row"><span>Likes / Comments / Shares (30 din)</span><span>'+fmt(ig.likes30d)+" / "+fmt(ig.comments30d)+" / "+fmt(ig.shares30d)+'</span></div>'+
+  "<h3>🎬 Reel-wise performance</h3>"+vrows(ig.reels,"views")+
+  "<h3>⚠️ Galtiyaan / Problems</h3>"+ulist(ig.problems)+
+  "<h3>✅ Sudhaar / Next steps</h3>"+ulist(ig.nextSteps)+closeBtn("ig");
+
+ var l28=yt.last28d||{};
+ document.getElementById("detail-yt").innerHTML=
+  "<h2>▶️ YouTube Detail — "+esc(yt.channel)+"</h2><p>"+esc(yt.handle)+" · Monetisation race</p>"+
+  '<div class="row" style="margin-top:12px"><span>Watch hours</span><span>'+fmt(yt.watchHours)+" / "+fmt(yt.watchHoursTarget)+" ("+yp+"%)</span></div>"+
+  '<div class="row"><span>Abhi aur chahiye</span><span>'+fmt(yt.watchHoursLeft||(yt.watchHoursTarget-yt.watchHours))+" ghante</span></div>"+
+  '<div class="row"><span>Subscribers</span><span>'+fmt(yt.subscribers)+' <span class="done">✓ 1,000 target poora</span></span></div>'+
+  '<div class="row"><span>Total videos / Total views</span><span>'+fmt(yt.videos)+" / "+fmt(yt.totalViews)+'</span></div>'+
+  '<div class="row"><span>Last 28 din: views</span><span>'+fmt(l28.views)+'</span></div>'+
+  '<div class="row"><span>Last 28 din: watch time</span><span>~'+fmt(Math.round((l28.watchMinutes||0)/60))+" ghante</span></div>"+
+  '<div class="row"><span>Last 28 din: naye subscribers</span><span>+'+fmt(l28.subscribersGained)+'</span></div>'+
+  "<h3>🆕 Recent videos — kaisa perform kiya</h3>"+vrows(yt.recentVideos,"views")+
+  "<h3>🏆 Top videos — sabse zyada views wali</h3>"+vrows(yt.topVideos,"views")+
+  "<h3>⚠️ Galtiyaan / Problems</h3>"+ulist(yt.problems)+
+  "<h3>✅ Sudhaar / Next steps</h3>"+ulist(yt.nextSteps)+closeBtn("yt");
+
+ document.getElementById("detail-web").innerHTML=
+  "<h2>🌐 Website Detail</h2><p>"+esc(web.domain)+"</p>"+
+  '<div class="row" style="margin-top:12px"><span>Visitors</span><span>~'+fmt(web.visitors)+'</span></div>'+
+  '<div class="row"><span>Period</span><span>'+esc(web.visitorsNote)+'</span></div>'+
+  '<div class="row"><span>Goal</span><span>'+fmt(web.visitorsTarget)+" / month ("+wp+"% poora)</span></div>"+
+  '<div class="row"><span>GA4 analytics</span><span>'+(web.ga4Connected?"Connected":"Abhi connected nahi")+'</span></div>'+
+  '<div class="row"><span>Orders analytics</span><span>'+(web.ordersConnected?"Connected":"Abhi connected nahi")+'</span></div>'+
+  "<h3>⚠️ Galtiyaan / Problems</h3>"+ulist(web.problems)+
+  "<h3>✅ Sudhaar / Next steps</h3>"+ulist(web.nextSteps)+closeBtn("web");
+}
+function toggleDetail(k){
+ ["ig","yt","web"].forEach(function(x){
+  var el=document.getElementById("detail-"+x);
+  if(x===k){var was=el.classList.contains("open");el.classList.toggle("open",!was);if(!was)setTimeout(function(){el.scrollIntoView({behavior:"smooth",block:"start"});},50);}
+  else el.classList.remove("open");
+ });
 }
 render(FALLBACK);
-fetch("tracker-data.json?v=" + Date.now(), {cache:"no-store"})
-  .then(function(r){ if(!r.ok) throw new Error(r.status); return r.json(); })
-  .then(render)
-  .catch(function(){ /* fallback numbers hi dikhenge */ });
+fetch("tracker-data.json?v="+Date.now(),{cache:"no-store"})
+ .then(function(r){if(!r.ok)throw new Error(r.status);return r.json();})
+ .then(render).catch(function(){});
 </script>
 </body>
 </html>
