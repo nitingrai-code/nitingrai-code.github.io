@@ -1,6 +1,6 @@
 {
  "_comment": "DAILY UPDATE: update only the numbers and lists in this file; index.html will display the new data automatically. This is a public page - never add orders, customer data, email addresses, phone numbers or revenue. All text must be in proper professional English.",
- "updated": "25 December 2026",
+ "updated": "26 December 2026",
  "instagram": {
   "handle": "@stichify_com",
   "followers": 67,
@@ -19,24 +19,24 @@
   "reels": [
    {
     "title": "Hoodie era reel (brand showcase)",
-    "views": 150,
-    "likes": 17,
+    "views": 165,
+    "likes": 18,
     "comments": 0,
     "label": "Best reel"
    },
    {
     "title": "Christmas hoodie reel (red hoodie)",
-    "views": 123,
+    "views": 128,
     "likes": 17,
     "comments": 1,
     "label": "Strong"
    },
    {
     "title": "Too heavy to ignore (4-colour hoodie)",
-    "views": 78,
-    "likes": 17,
+    "views": 90,
+    "likes": 18,
     "comments": 3,
-    "label": "New, still growing"
+    "label": "Strong"
    }
   ],
   "problems": [
@@ -57,16 +57,16 @@
   "channel": "Gaurav Rai",
   "subscribers": 1180,
   "subscribersTarget": 1000,
-  "watchHours": 272,
+  "watchHours": 271,
   "watchHoursTarget": 4000,
-  "watchHoursLeft": 3728,
+  "watchHoursLeft": 3729,
   "videos": 290,
-  "totalViews": 203349,
+  "totalViews": 203351,
   "last28d": {
-   "views": 2650,
-   "watchMinutes": 1343,
+   "views": 2871,
+   "watchMinutes": 1606,
    "subscribersGained": 11,
-   "likes": 70,
+   "likes": 88,
    "comments": 4
   },
   "recentVideos": [
@@ -116,7 +116,7 @@
   "topVideos": [
    {
     "title": "Tatkal Ticket Scam EXPOSED",
-    "views": 15309,
+    "views": 15310,
     "likes": 348
    },
    {
@@ -131,7 +131,7 @@
    },
    {
     "title": "The Story of Murga Mahadev Temple",
-    "views": 8470,
+    "views": 8476,
     "likes": 148
    },
    {
@@ -151,7 +151,7 @@
    "Topics are mixed - Shiva, soda scams, crime and politics together. The audience cannot tell what the channel is about.",
    "Every title includes #trending, which does not help performance.",
    "Thumbnails and titles are weak, so videos do not earn clicks. New thumbnails were added for the El Nino and Fake Army videos on 24 December.",
-   "Eligible long-form watch hours stand at 272 of 4,000 - another 3,728 hours are needed for monetisation. Shorts watch time does not count toward this target."
+   "Eligible long-form watch hours stand at 271 of 4,000 - another 3,729 hours are needed for monetisation. Shorts watch time does not count toward this target."
   ],
   "nextSteps": [
    "Publish 3 long videos per week on one clear topic line - current affairs, scam exposes and social issues, in an Open Letter style.",
