@@ -1,48 +1,30 @@
 {
  "_comment": "DAILY UPDATE: update only the numbers and lists in this file; index.html will display the new data automatically. This is a public page - never add orders, customer data, email addresses, phone numbers or revenue. All text must be in proper professional English.",
- "updated": "27 December 2026",
+ "updated": "28 December 2026",
  "instagram": {
   "handle": "@stichify_com",
   "followers": 68,
-  "views30d": 1651,
-  "profileVisits30d": 81,
+  "views30d": 1662,
+  "profileVisits30d": 79,
   "bioLinkTaps30d": 4,
-  "period": "26 Nov - 25 Dec 2026",
+  "period": "27 Nov - 26 Dec 2026",
   "interactions30d": 164,
   "likes30d": 151,
   "comments30d": 9,
   "shares30d": 3,
-  "reelsViews30d": 967,
-  "postsViews30d": 550,
+  "reelsViews30d": 983,
+  "postsViews30d": 552,
   "storiesViews30d": 122,
-  "nonFollowerShare": "68.5%",
+  "nonFollowerShare": "68.8%",
   "reels": [
-   {
-    "title": "Hoodie era reel (brand showcase)",
-    "views": 166,
-    "likes": 18,
-    "comments": 0,
-    "label": "Best reel"
-   },
-   {
-    "title": "Christmas hoodie reel (red hoodie)",
-    "views": 129,
-    "likes": 17,
-    "comments": 1,
-    "label": "Strong"
-   },
-   {
-    "title": "Too heavy to ignore (4-colour hoodie)",
-    "views": 93,
-    "likes": 19,
-    "comments": 3,
-    "label": "Strong"
-   }
+   {"title": "Hoodie era reel (brand showcase)", "views": 174, "likes": 18, "comments": 0, "label": "Best reel"},
+   {"title": "Christmas hoodie reel (red hoodie)", "views": 130, "likes": 17, "comments": 1, "label": "Strong"},
+   {"title": "Too heavy to ignore (4-colour hoodie)", "views": 93, "likes": 19, "comments": 3, "label": "Strong"}
   ],
   "problems": [
    "Bio link taps are very low - only 4 in 30 days. People view the profile but do not continue to the website.",
    "Follower growth is slow - currently at 68 followers.",
-   "68.5% of views come from non-followers, but they are not following the account. The follow hook at the end of reels is weak.",
+   "68.8% of views come from non-followers, but they are not following the account. The follow hook at the end of reels is weak.",
    "Only 3 shares in 30 days - the content needs more share-worthy moments.",
    "No new reel has been posted since 24 December, so views are cooling down."
   ],
@@ -62,89 +44,24 @@
   "watchHoursTarget": 4000,
   "watchHoursLeft": 3729,
   "videos": 290,
-  "totalViews": 203377,
-  "last28d": {
-   "views": 2871,
-   "watchMinutes": 1606,
-   "subscribersGained": 11,
-   "likes": 88,
-   "comments": 4
-  },
+  "totalViews": 203382,
+  "last28d": {"views": 2871, "watchMinutes": 1606, "subscribersGained": 11, "likes": 88, "comments": 4},
   "recentVideos": [
-   {
-    "title": "Shiva Tandava - The Science Behind It",
-    "views": 397,
-    "likes": 26,
-    "label": "Average"
-   },
-   {
-    "title": "Super El Nino 2026 (new thumbnail, 24 Dec)",
-    "views": 1394,
-    "likes": 26,
-    "label": "Best recent video"
-   },
-   {
-    "title": "Abhinay Sir Exposed",
-    "views": 63,
-    "likes": 4,
-    "label": "Weak"
-   },
-   {
-    "title": "Soda Scam",
-    "views": 53,
-    "likes": 7,
-    "label": "Weak"
-   },
-   {
-    "title": "Bengal Election: BJP vs TMC",
-    "views": 53,
-    "likes": 9,
-    "label": "Weak"
-   },
-   {
-    "title": "Mamata Banerjee - The Iron Lady",
-    "views": 327,
-    "likes": 19,
-    "label": "Average"
-   },
-   {
-    "title": "Fake Army Training Scam (new thumbnail, 24 Dec)",
-    "views": 630,
-    "likes": 23,
-    "label": "Strong"
-   }
+   {"title": "Shiva Tandava - The Science Behind It", "views": 397, "likes": 26, "label": "Average"},
+   {"title": "Super El Nino 2026 (new thumbnail, 24 Dec)", "views": 1394, "likes": 26, "label": "Best recent video"},
+   {"title": "Abhinay Sir Exposed", "views": 63, "likes": 4, "label": "Weak"},
+   {"title": "Soda Scam", "views": 53, "likes": 7, "label": "Weak"},
+   {"title": "Bengal Election: BJP vs TMC", "views": 53, "likes": 9, "label": "Weak"},
+   {"title": "Mamata Banerjee - The Iron Lady", "views": 327, "likes": 19, "label": "Average"},
+   {"title": "Fake Army Training Scam (new thumbnail, 24 Dec)", "views": 630, "likes": 23, "label": "Strong"}
   ],
   "topVideos": [
-   {
-    "title": "Tatkal Ticket Scam EXPOSED",
-    "views": 15310,
-    "likes": 348
-   },
-   {
-    "title": "Chhath Puja - Why and How It Is Celebrated",
-    "views": 9868,
-    "likes": 96
-   },
-   {
-    "title": "Naga Sadhu Documentary",
-    "views": 8999,
-    "likes": 105
-   },
-   {
-    "title": "The Story of Murga Mahadev Temple",
-    "views": 8476,
-    "likes": 148
-   },
-   {
-    "title": "Kumbh Mela 2025",
-    "views": 2540,
-    "likes": 61
-   },
-   {
-    "title": "Online Shopping Scams",
-    "views": 2128,
-    "likes": 52
-   }
+   {"title": "Tatkal Ticket Scam EXPOSED", "views": 15310, "likes": 348},
+   {"title": "Chhath Puja - Why and How It Is Celebrated", "views": 9868, "likes": 96},
+   {"title": "Naga Sadhu Documentary", "views": 8999, "likes": 105},
+   {"title": "The Story of Murga Mahadev Temple", "views": 8476, "likes": 148},
+   {"title": "Kumbh Mela 2025", "views": 2540, "likes": 61},
+   {"title": "Online Shopping Scams", "views": 2128, "likes": 52}
   ],
   "problems": [
    "Biggest issue: no new video has been uploaded for almost 5 months, so the channel has gone quiet.",
