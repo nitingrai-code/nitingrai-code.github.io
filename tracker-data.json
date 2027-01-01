@@ -1,50 +1,50 @@
 {
  "_comment": "DAILY UPDATE: update only the numbers and lists in this file; index.html will display the new data automatically. This is a public page - never add orders, customer data, email addresses, phone numbers or revenue. All text must be in proper professional English.",
- "updated": "30 December 2026",
+ "updated": "1 January 2027",
  "instagram": {
   "handle": "@stichify_com",
-  "followers": 68,
-  "views30d": 1718,
-  "profileVisits30d": 74,
-  "bioLinkTaps30d": 4,
-  "period": "29 Nov - 28 Dec 2026",
-  "interactions30d": 167,
-  "likes30d": 153,
-  "comments30d": 9,
+  "followers": 70,
+  "views30d": 5922,
+  "profileVisits30d": 239,
+  "bioLinkTaps30d": 12,
+  "period": "1 - 30 December 2026",
+  "interactions30d": 298,
+  "likes30d": 278,
+  "comments30d": 13,
   "shares30d": 3,
-  "reelsViews30d": 1039,
-  "postsViews30d": 552,
+  "reelsViews30d": 1294,
+  "postsViews30d": 4497,
   "storiesViews30d": 122,
-  "nonFollowerShare": "69.5%",
+  "nonFollowerShare": "89.1%",
   "reels": [
    {
     "title": "Hoodie era reel (brand showcase)",
-    "views": 201,
+    "views": 224,
     "likes": 18,
     "comments": 0,
     "label": "Best reel"
    },
    {
     "title": "Christmas hoodie reel (red hoodie)",
-    "views": 148,
+    "views": 171,
     "likes": 17,
     "comments": 1,
     "label": "Strong"
    },
    {
     "title": "Too heavy to ignore (4-colour hoodie)",
-    "views": 114,
+    "views": 137,
     "likes": 19,
     "comments": 3,
     "label": "Strong"
    }
   ],
   "problems": [
-   "Bio link taps are very low - only 4 in 30 days. People view the profile but do not continue to the website.",
-   "Follower growth is slow - currently at 68 followers.",
-   "69.5% of views come from non-followers, but they are not following the account. The follow hook at the end of reels is weak.",
+   "Bio link taps remain low - only 12 in 30 days against 239 profile visits. People view the profile but few continue to the website.",
+   "Follower growth is slow - currently at 70 followers.",
+   "89.1% of views come from non-followers, but they are not following the account. The follow hook at the end of reels is weak.",
    "Only 3 shares in 30 days - the content needs more share-worthy moments.",
-   "No new reel has been posted since 24 December, so views are cooling down."
+   "No new reel has been posted since 24 December, even though views spiked strongly on 29 and 30 December. Fresh reels are needed to sustain this momentum."
   ],
   "nextSteps": [
    "Post at least 3 fresh reels daily - hoodies and colourful printed t-shirts, shown like the real products.",
@@ -62,7 +62,7 @@
   "watchHoursTarget": 4000,
   "watchHoursLeft": 3729,
   "videos": 290,
-  "totalViews": 203428,
+  "totalViews": 203449,
   "last28d": {
    "views": 2871,
    "watchMinutes": 1606,
@@ -147,7 +147,7 @@
    }
   ],
   "problems": [
-   "Biggest issue: no new video has been uploaded for almost 5 months, so the channel has gone quiet.",
+   "Biggest issue: no new long video has been uploaded since July 2026, so the channel has gone quiet.",
    "Recent videos are stuck at 50-400 views, while older top videos have reached 8,000-15,000 views.",
    "Topics are mixed - Shiva, soda scams, crime and politics together. The audience cannot tell what the channel is about.",
    "Every title includes #trending, which does not help performance.",
@@ -173,7 +173,7 @@
   "problems": [
    "Visitors are currently around 2,800 per month against a goal of 10,000 per month - only 28% of the target.",
    "Google Analytics (GA4) is not connected yet, so exact visitor and order tracking is not available.",
-   "Very little traffic is coming from Instagram - only 4 bio link taps in 30 days."
+   "Very little traffic is coming from Instagram - only 12 bio link taps in 30 days."
   ],
   "nextSteps": [
    "Drive Instagram traffic to the website with daily reels and stories, with a shop link everywhere.",
