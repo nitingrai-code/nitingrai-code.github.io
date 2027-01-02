@@ -1,21 +1,21 @@
 {
  "_comment": "DAILY UPDATE: update only the numbers and lists in this file; index.html will display the new data automatically. This is a public page - never add orders, customer data, email addresses, phone numbers or revenue. All text must be in proper professional English.",
- "updated": "1 January 2027",
+ "updated": "2 January 2027",
  "instagram": {
   "handle": "@stichify_com",
-  "followers": 70,
-  "views30d": 5922,
-  "profileVisits30d": 239,
+  "followers": 68,
+  "views30d": 6725,
+  "profileVisits30d": 245,
   "bioLinkTaps30d": 12,
-  "period": "1 - 30 December 2026",
-  "interactions30d": 298,
-  "likes30d": 278,
+  "period": "2 - 31 December 2026",
+  "interactions30d": 320,
+  "likes30d": 300,
   "comments30d": 13,
   "shares30d": 3,
-  "reelsViews30d": 1294,
-  "postsViews30d": 4497,
+  "reelsViews30d": 1299,
+  "postsViews30d": 5295,
   "storiesViews30d": 122,
-  "nonFollowerShare": "89.1%",
+  "nonFollowerShare": "90%",
   "reels": [
    {
     "title": "Hoodie era reel (brand showcase)",
@@ -26,25 +26,25 @@
    },
    {
     "title": "Christmas hoodie reel (red hoodie)",
-    "views": 171,
+    "views": 172,
     "likes": 17,
     "comments": 1,
     "label": "Strong"
    },
    {
     "title": "Too heavy to ignore (4-colour hoodie)",
-    "views": 137,
+    "views": 138,
     "likes": 19,
     "comments": 3,
     "label": "Strong"
    }
   ],
   "problems": [
-   "Bio link taps remain low - only 12 in 30 days against 239 profile visits. People view the profile but few continue to the website.",
-   "Follower growth is slow - currently at 70 followers.",
-   "89.1% of views come from non-followers, but they are not following the account. The follow hook at the end of reels is weak.",
+   "Bio link taps remain low - only 12 in 30 days against 245 profile visits. People view the profile but few continue to the website.",
+   "Follower growth is slow - currently at 68 followers, down from 70 at the start of January.",
+   "90% of views come from non-followers, but they are not following the account. The follow hook at the end of reels is weak.",
    "Only 3 shares in 30 days - the content needs more share-worthy moments.",
-   "No new reel has been posted since 24 December, even though views spiked strongly on 29 and 30 December. Fresh reels are needed to sustain this momentum."
+   "No new reel has been posted since 24 December, even though views spiked strongly from 29 to 31 December. Fresh reels are needed to sustain this momentum."
   ],
   "nextSteps": [
    "Post at least 3 fresh reels daily - hoodies and colourful printed t-shirts, shown like the real products.",
@@ -61,8 +61,8 @@
   "watchHours": 271,
   "watchHoursTarget": 4000,
   "watchHoursLeft": 3729,
-  "videos": 290,
-  "totalViews": 203449,
+  "videos": 291,
+  "totalViews": 203466,
   "last28d": {
    "views": 2871,
    "watchMinutes": 1606,
